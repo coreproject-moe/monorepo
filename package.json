@@ -10,8 +10,8 @@
 	},
 	"devDependencies": {
 		"@changesets/cli": "^2.29.7",
-		"@nx/eslint": "23.3.3",
-		"@nx/jest": "23.3.3",
+		"@nx/eslint": "24.1.1",
+		"@nx/jest": "24.1.1",
 		"eslint": "^9.28.0",
 		"jest": "^30.0.1",
 		"nx": "23.2.1",
